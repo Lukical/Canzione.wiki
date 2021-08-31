@@ -13,7 +13,7 @@ O software que será produzido será um serviço digital de streaming de música
 
 ### Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 
-Pessoas nos mais diversos aspectos sociais e culturais a todo momento são envolvidas e inspiradas com música, seja em um pequeno momento de suas vidas ou em um evento único, como também a música gera prazer e desencadeia hormônios de bem estar, sendo a mesma usada diariamente em terapia e/ou hobby de milhares de pessoas. Pessoas desde as mais pobres as mais ricas, desde os mais diferentes gostos musicais.
+Pessoas nos mais diversos aspectos sociais e culturais a todo momento são envolvidas e inspiradas com música, seja em um pequeno momento de suas vidas ou em um evento único, como também a música gera prazer e desencadeia hormônios de bem estar, sendo a mesma usada diariamente em terapia e/ou hobby de milhares de pessoas. Pessoas desde as mais pobres as mais ricas, desde os mais diferentes gostos musicais e culturais.
 
 ### Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
 
