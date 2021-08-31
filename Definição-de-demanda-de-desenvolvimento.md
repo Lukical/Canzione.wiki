@@ -17,11 +17,20 @@ Pessoas nos mais diversos aspectos sociais e culturais a todo momento são envol
 
 ### Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
 
+Planejar recursos para o desenvolvimento, Criação de modelos para a adaptação do software e a construção
+do projeto em conjunto de testes e da geração do código aplicado.
 
 ### Descreva quais recursos a equipe dispõe para este desenvolvimento
 
+Recursos baseado na construção de um aplicativo com uma linguagem apropriada para a área de musicas e compatível
+com a maioria dos hardwares e sistemas operacionais.
 
 ### Identifique os principais critérios de qualidade para o produto
 
+Boa comunicação entre o software e o usuário, Atualizações constante do software,
+Software de escala global,sofware portável, alta segurança de dados, alta eficiência.
 
 ### Avalie os riscos
+
+Baixa expectativa devido a concorrentes, não atender ao gosto do usuário, tornar-se obsoleto antes
+do produto final ou até lançar antes de ser finalizado com todos os testes e correções de bugs.
