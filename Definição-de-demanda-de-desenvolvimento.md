@@ -1,15 +1,14 @@
 ### O problema ou oportunidade percebida
 
-Streaming de conteúdo está cada vez mais normal nos dias de hoje, seja de Filmes, Séries e Música, os serviços estão cada vez mais crescendo seja de conteúdo ou também de público. Dado a oportunidade de ter milhares de clientes e conteúdo quase ilimitado devido a grande indústria musical espalhada no mundo, é evidente a oportunidade de adquirir clientes.
+Dado a oportunidade de ter milhares de clientes e conteúdo quase ilimitado devido a grande indústria musical espalhada no mundo, é evidente a oportunidade de adquirir clientes.
 
 ### A razão ou justificativa para esta demanda
 
-
+Streaming de conteúdo está cada vez mais normal nos dias de hoje, seja de Filmes, Séries e Música, os serviços estão cada vez mais crescendo seja de conteúdo ou também de público.
 
 ### A descrição sucinta do produto de software que será produzido
 
 O software que será produzido será um serviço digital de streaming de músicas que da acesso a milhares de músicas de artistas ao redor do globo oferecendo os mais diversos estilos musicais podendo o cliente ter a flexibilidade de escutar música nos mais diversos dispositivos.
-
 
 ### Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 
