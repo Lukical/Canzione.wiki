@@ -1,6 +1,6 @@
 <table border="1">    
   <tr>
-    <th colspan="7">Lista de Requisitos</th>
+    <th colspan="7"><h2>Lista de Requisitos</h2></th>
   </tr>        
   <tr>
     <td>Número</td>
