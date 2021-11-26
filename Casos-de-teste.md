@@ -74,3 +74,5 @@ mtOutValorFatura = (((valorTarifaBase * multiplicadorTarifa) * mtInValorMedicao)
     <td>R$36,00</td>
   </tr>
 </table>
+
+<h2>Teste Caixa Preta:</h2>
